@@ -9,7 +9,7 @@ sns = boto3.client(
     region_name="us-east-2"
 )
 
-TOPIC_ARN = "arn:aws:sns:us-east-2:371034784453:takeo"
+TOPIC_ARN = "yourtopic"
 
 def publish_message():
     message = {
