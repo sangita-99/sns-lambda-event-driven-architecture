@@ -4,8 +4,8 @@ import json
 # Create SNS client with direct credentials
 sns = boto3.client(
     "sns",
-    aws_access_key_id="AKIAVMY3FQLCWARSHKUV",
-    aws_secret_access_key="J+iRo+6wpDKRQK+knkRbHvjy/qkXrnKerXZCWPon",
+    aws_access_key_id="#youraccesskeyid",
+    aws_secret_access_key="yoursecretacesskey",
     region_name="us-east-2"
 )
 
